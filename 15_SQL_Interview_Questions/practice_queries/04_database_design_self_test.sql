@@ -1,0 +1,17 @@
+-- Self-test: Database Design. Answer aloud (and write a query where you can) before reading the theory file.
+-- 47. What is normalisation?
+-- 48. What is 1NF?
+-- 49. What is 2NF?
+-- 50. What is 3NF?
+-- 51. What is BCNF?
+-- 52. What is denormalisation?
+-- 53. What is an ER diagram?
+-- 54. What is cardinality?
+-- 55. How is many-to-many implemented?
+-- 56. What is a candidate key?
+-- 57. What is an alternate key?
+-- 58. What is a surrogate key?
+-- 59. What is referential integrity?
+-- 60. What is the difference between a schema and an instance?
+-- 61. OLTP versus OLAP?
+-- 62. What is a star schema?

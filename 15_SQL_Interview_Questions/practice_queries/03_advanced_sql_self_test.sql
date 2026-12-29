@@ -1,0 +1,15 @@
+-- Self-test: Advanced SQL. Answer aloud (and write a query where you can) before reading the theory file.
+-- 33. What is a CTE?
+-- 34. What is a recursive CTE?
+-- 35. What is a window function?
+-- 36. What is a stored procedure?
+-- 37. What is a stored function?
+-- 38. What is a trigger?
+-- 39. What is a transaction?
+-- 40. What are ACID properties?
+-- 41. What are the isolation levels?
+-- 42. What is a phantom read?
+-- 43. What is a deadlock?
+-- 44. What is MVCC?
+-- 45. What is SQL injection?
+-- 46. What is the difference between a shared and an exclusive lock?

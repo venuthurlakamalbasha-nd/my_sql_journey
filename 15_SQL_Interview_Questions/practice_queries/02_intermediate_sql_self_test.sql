@@ -1,0 +1,17 @@
+-- Self-test: Intermediate SQL. Answer aloud (and write a query where you can) before reading the theory file.
+-- 17. In what order are SELECT clauses logically processed?
+-- 18. What is the difference between UNION and UNION ALL?
+-- 19. What is CASE?
+-- 20. How do aggregates treat NULL?
+-- 21. What is COALESCE?
+-- 22. What does NULLIF do?
+-- 23. How do you find duplicate values?
+-- 24. How do you delete duplicates but keep one?
+-- 25. What is a view?
+-- 26. What is a temporary table?
+-- 27. What is AUTO_INCREMENT?
+-- 28. Can a table have several UNIQUE keys?
+-- 29. What is a composite key?
+-- 30. What is BETWEEN?
+-- 31. What is the difference between IN and EXISTS?
+-- 32. What is a self join?

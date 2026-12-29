@@ -1,0 +1,11 @@
+-- Self-test: Subqueries. Answer aloud (and write a query where you can) before reading the theory file.
+-- 76. What is a subquery?
+-- 77. What is a correlated subquery?
+-- 78. What is a scalar subquery?
+-- 79. What is a derived table?
+-- 80. What does ANY mean?
+-- 81. What does ALL mean?
+-- 82. Why might NOT IN return nothing?
+-- 83. How do you get the second highest salary?
+-- 84. Subquery or join?
+-- 85. What is error 1093 in MySQL?

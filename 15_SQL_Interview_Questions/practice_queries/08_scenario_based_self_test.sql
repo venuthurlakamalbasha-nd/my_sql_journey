@@ -1,0 +1,11 @@
+-- Self-test: Scenario Based. Answer aloud (and write a query where you can) before reading the theory file.
+-- 96. Find customers who never ordered.
+-- 97. A report total is double the real figure. Why?
+-- 98. How would you find the latest order per customer?
+-- 99. How do you show months with no sales?
+-- 100. Two users buy the last item together. How do you prevent overselling?
+-- 101. You ran UPDATE without WHERE. What now?
+-- 102. How would you add a column to a huge table safely?
+-- 103. How do you find employees earning more than their manager?
+-- 104. How would you pivot statuses into columns?
+-- 105. How do you verify data after a migration?

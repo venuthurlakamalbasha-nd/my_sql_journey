@@ -1,0 +1,17 @@
+-- Self-test: Basic SQL. Answer aloud (and write a query where you can) before reading the theory file.
+-- 1. What is SQL?
+-- 2. What is a database?
+-- 3. What is a table?
+-- 4. What is a primary key?
+-- 5. What is a foreign key?
+-- 6. What are DDL, DML, DQL, DCL and TCL?
+-- 7. What is the difference between CHAR and VARCHAR?
+-- 8. What is NULL?
+-- 9. What does DISTINCT do?
+-- 10. What is the difference between WHERE and HAVING?
+-- 11. What does ORDER BY do?
+-- 12. What is an alias?
+-- 13. What does LIMIT do?
+-- 14. What is the difference between DELETE and TRUNCATE?
+-- 15. What are constraints?
+-- 16. What is an aggregate function?

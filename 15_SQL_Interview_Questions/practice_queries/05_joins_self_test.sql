@@ -1,0 +1,14 @@
+-- Self-test: Joins. Answer aloud (and write a query where you can) before reading the theory file.
+-- 63. What is a join?
+-- 64. What is an INNER JOIN?
+-- 65. What is a LEFT JOIN?
+-- 66. What is a RIGHT JOIN?
+-- 67. Does MySQL support FULL OUTER JOIN?
+-- 68. What is a CROSS JOIN?
+-- 69. What is the difference between ON and WHERE in an outer join?
+-- 70. How do you find rows without a match?
+-- 71. Why can a join increase SUM results?
+-- 72. JOIN versus UNION?
+-- 73. What is USING?
+-- 74. What is a NATURAL JOIN?
+-- 75. What join algorithms does MySQL use?

@@ -1,0 +1,11 @@
+-- Self-test: Window Functions. Answer aloud (and write a query where you can) before reading the theory file.
+-- 86. What does OVER() do?
+-- 87. What is PARTITION BY?
+-- 88. ROW_NUMBER versus RANK versus DENSE_RANK?
+-- 89. What does NTILE do?
+-- 90. What do LAG and LEAD do?
+-- 91. Why does LAST_VALUE surprise people?
+-- 92. How do you compute a running total?
+-- 93. How do you compute a moving average?
+-- 94. ROWS versus RANGE?
+-- 95. How do you get top N per group?

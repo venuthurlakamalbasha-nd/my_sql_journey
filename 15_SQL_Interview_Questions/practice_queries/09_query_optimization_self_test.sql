@@ -1,0 +1,12 @@
+-- Self-test: Query Optimization. Answer aloud (and write a query where you can) before reading the theory file.
+-- 106. How do you investigate a slow query?
+-- 107. What does EXPLAIN show?
+-- 108. What is a full table scan?
+-- 109. What is a covering index?
+-- 110. What is the leftmost prefix rule?
+-- 111. What is a sargable condition?
+-- 112. Why avoid SELECT *?
+-- 113. Do indexes speed up everything?
+-- 114. Why is a large OFFSET slow?
+-- 115. EXISTS or COUNT(*) > 0?
+-- 116. What is selectivity?
